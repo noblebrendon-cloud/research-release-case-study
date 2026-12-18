@@ -1,0 +1,128 @@
+{
+  "versions": {
+    "pymupdf": "1.26.6",
+    "mupdf": "1.26.11",
+    "pdftoppm": "pdftoppm version 26.05.0",
+    "pdftotext": "pdftotext version 25.03.0"
+  },
+  "original": {
+    "bytes": 153709,
+    "sha256": "274f6fb9dbdecc3a00aea1eca6c07aec8cd9af27b923d025f93cf257b2124965",
+    "pdf_revisions": 1,
+    "trailer_info_reference": true,
+    "title_available_via_pymupdf": true,
+    "author_available_via_pymupdf": true,
+    "document_level_c2pa_reference": false,
+    "content_credentials_named": false,
+    "embedded_files": [],
+    "pages": [
+      {
+        "page": 1,
+        "rgb_size": [
+          1224,
+          1584
+        ],
+        "rgb_sha256": "cb84c66a27dfbfb46f98ed2ade2673564de78b73e18b4ca5b680d163df299dc6",
+        "text_sha256": "d9ca3d7712cb88f860f0d2e47284e457c9028d3d581a00c05d007c05a3320a3c",
+        "links_sha256": "e72576a7e2e6b403dd19696e65c5957470e5e96e96682a2df731130890932a5b",
+        "link_count": 12,
+        "uri_count": 4,
+        "poppler_ppm_sha256": "181f52a86010496efcd82497a1b7da8986f0cfc94a6db456dea1e6d430001ed9"
+      },
+      {
+        "page": 2,
+        "rgb_size": [
+          1224,
+          1584
+        ],
+        "rgb_sha256": "e5f46d5b826aee5832bc82ef2ed47304438d21cccd47f48578ef5f40c3a18984",
+        "text_sha256": "87c567f3518d69743b9262fe7fc7abb694eeab09b5ac395ffdf9198683860b4a",
+        "links_sha256": "f078f260e21e98b3e7894a7c26cc0843773c7800aabbf79822836581eb197197",
+        "link_count": 6,
+        "uri_count": 2,
+        "poppler_ppm_sha256": "eea7a9f4078bd2ce055691bc45d97354493e2da3c3cf9c333c5123456b7a702b"
+      },
+      {
+        "page": 3,
+        "rgb_size": [
+          1224,
+          1584
+        ],
+        "rgb_sha256": "9a8849c5236f6b5fd1d4c122aa6503e67abddcb962a5b35f78b8a5195d899a57",
+        "text_sha256": "05903d90892987c607451f13dee981847d272fc035790cf3f012ff3906641519",
+        "links_sha256": "f6d10bb1ca2e8b4b4855915a915e82d2ef166a8ecdf377ec2e0f369f40b673ff",
+        "link_count": 7,
+        "uri_count": 3,
+        "poppler_ppm_sha256": "51ac91fe56722b79aa3dc0f30830a14296177f5874b6dae02663275ab7aa81a0"
+      }
+    ],
+    "xmp_utf8_sha256": "ccb0d8baedfa932b5cd02615e87ba365caaa74a751487e53ddcbbfe9c6ba1a1f",
+    "poppler_text_sha256": "733e9dd94dd80996f7f8455e15e38032a475820d907c9004427e1c7deb066d8e"
+  },
+  "saved": {
+    "bytes": 178837,
+    "sha256": "61c7157376a84366dae67cea8683de9bf9fee4d2c867406cf30718eafcd1a6c1",
+    "pdf_revisions": 2,
+    "trailer_info_reference": false,
+    "title_available_via_pymupdf": false,
+    "author_available_via_pymupdf": false,
+    "document_level_c2pa_reference": true,
+    "content_credentials_named": true,
+    "embedded_files": [
+      {
+        "bytes": 24294,
+        "sha256": "6eba1f9b14dd114b3a74a1b326123269f9df1b0a419ffd759e816680aac38859"
+      }
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "rgb_size": [
+          1224,
+          1584
+        ],
+        "rgb_sha256": "cb84c66a27dfbfb46f98ed2ade2673564de78b73e18b4ca5b680d163df299dc6",
+        "text_sha256": "d9ca3d7712cb88f860f0d2e47284e457c9028d3d581a00c05d007c05a3320a3c",
+        "links_sha256": "e72576a7e2e6b403dd19696e65c5957470e5e96e96682a2df731130890932a5b",
+        "link_count": 12,
+        "uri_count": 4,
+        "poppler_ppm_sha256": "181f52a86010496efcd82497a1b7da8986f0cfc94a6db456dea1e6d430001ed9"
+      },
+      {
+        "page": 2,
+        "rgb_size": [
+          1224,
+          1584
+        ],
+        "rgb_sha256": "e5f46d5b826aee5832bc82ef2ed47304438d21cccd47f48578ef5f40c3a18984",
+        "text_sha256": "87c567f3518d69743b9262fe7fc7abb694eeab09b5ac395ffdf9198683860b4a",
+        "links_sha256": "f078f260e21e98b3e7894a7c26cc0843773c7800aabbf79822836581eb197197",
+        "link_count": 6,
+        "uri_count": 2,
+        "poppler_ppm_sha256": "eea7a9f4078bd2ce055691bc45d97354493e2da3c3cf9c333c5123456b7a702b"
+      },
+      {
+        "page": 3,
+        "rgb_size": [
+          1224,
+          1584
+        ],
+        "rgb_sha256": "9a8849c5236f6b5fd1d4c122aa6503e67abddcb962a5b35f78b8a5195d899a57",
+        "text_sha256": "05903d90892987c607451f13dee981847d272fc035790cf3f012ff3906641519",
+        "links_sha256": "f6d10bb1ca2e8b4b4855915a915e82d2ef166a8ecdf377ec2e0f369f40b673ff",
+        "link_count": 7,
+        "uri_count": 3,
+        "poppler_ppm_sha256": "51ac91fe56722b79aa3dc0f30830a14296177f5874b6dae02663275ab7aa81a0"
+      }
+    ],
+    "xmp_utf8_sha256": "ccb0d8baedfa932b5cd02615e87ba365caaa74a751487e53ddcbbfe9c6ba1a1f",
+    "poppler_text_sha256": "733e9dd94dd80996f7f8455e15e38032a475820d907c9004427e1c7deb066d8e"
+  },
+  "identical_bytes": false,
+  "original_is_prefix": true,
+  "appended_bytes": 25128,
+  "append_sha256": "04f9bca1ceb01518ec4469508c008e9e0ad886b25387429a3090720f2692d9c8",
+  "all_page_checks_equal": true,
+  "poppler_text_equal": true,
+  "xmp_equal": true
+}

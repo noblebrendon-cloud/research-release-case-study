@@ -1,0 +1,9 @@
+What Does It Mean to Reproduce a Research Release?
+Working paper and accompanying materials, version 1.0
+
+© 2026 Brendon R. Coleman. All rights reserved.
+
+The author makes the paper and supporting materials publicly accessible
+for reading, inspection and verification. No open license is granted.
+Third-party works, standards and embedded credentials retain their own
+terms. The workflow examined in this paper has a separate record.

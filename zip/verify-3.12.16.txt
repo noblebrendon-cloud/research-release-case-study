@@ -1,0 +1,35 @@
+Checked 15 files against SHA256SUMS.txt
+test_01_inventory (__main__.ReleaseTests.test_01_inventory) ... ok
+test_02_empty_stage (__main__.ReleaseTests.test_02_empty_stage) ... ok
+test_03_embedded_output (__main__.ReleaseTests.test_03_embedded_output) ... ok
+test_04_date_outside_zip_range (__main__.ReleaseTests.test_04_date_outside_zip_range) ... ok
+test_05_parent_root (__main__.ReleaseTests.test_05_parent_root) ... ok
+test_06_current_root (__main__.ReleaseTests.test_06_current_root) ... ok
+test_07_trailing_space (__main__.ReleaseTests.test_07_trailing_space) ... ok
+test_08_trailing_dot (__main__.ReleaseTests.test_08_trailing_dot) ... ok
+test_09_environment_root (__main__.ReleaseTests.test_09_environment_root) ... ok
+test_10_same_length_edit (__main__.ReleaseTests.test_10_same_length_edit) ... ok
+test_11_insert (__main__.ReleaseTests.test_11_insert) ... ok
+test_12_rename (__main__.ReleaseTests.test_12_rename) ... ok
+test_13_environment_file (__main__.ReleaseTests.test_13_environment_file) ... ok
+test_14_case_collision (__main__.ReleaseTests.test_14_case_collision) ... ok
+test_15_backslash (__main__.ReleaseTests.test_15_backslash) ... ok
+test_16_private_key_extension (__main__.ReleaseTests.test_16_private_key_extension) ... ok
+test_17_device_name (__main__.ReleaseTests.test_17_device_name) ... ok
+test_18_symlink (__main__.ReleaseTests.test_18_symlink) ... ok
+test_19_hard_link (__main__.ReleaseTests.test_19_hard_link) ... ok
+test_20_vcs_directory (__main__.ReleaseTests.test_20_vcs_directory) ... ok
+test_21_archive_structure_and_replay (__main__.ReleaseTests.test_21_archive_structure_and_replay) ... ok
+test_22_refuse_overwrite (__main__.ReleaseTests.test_22_refuse_overwrite) ... ok
+test_23_equal_copies (__main__.ReleaseTests.test_23_equal_copies) ... ok
+test_24_one_byte_changed (__main__.ReleaseTests.test_24_one_byte_changed) ... ok
+test_25_missing_copy (__main__.ReleaseTests.test_25_missing_copy) ... ok
+test_26_bad_digest (__main__.ReleaseTests.test_26_bad_digest) ... ok
+test_27_duplicate_input (__main__.ReleaseTests.test_27_duplicate_input) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 1.925s
+
+OK
+Rebuilds identical | 66691 bytes | SHA-256 468052036eea1168661f89ea25e35dd900058631decab5e7877be2ea34746f9c
+Rebuild matches the supplied archive byte for byte.
